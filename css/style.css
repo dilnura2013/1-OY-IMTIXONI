@@ -1,0 +1,462 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+a {
+    text-decoration: none;
+    color: black;
+}
+
+ul {
+    list-style: none;
+}
+
+nav {
+    background-color: white;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    background-attachment: fixed;
+    position: fixed;
+    color: black;
+    width: 100%;
+
+
+}
+
+.container {
+    width: 1440px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.choynak {
+    justify-content: center;
+}
+
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+}
+
+.menus {
+    display: flex;
+    gap: 30px;
+}
+
+#hero {
+    padding-top: 80px;
+    padding-bottom: 250px;
+    background-image: url("../images/hero\ rasmi.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.hero-title {
+    font-size: 58px;
+    color: black;
+    font-family: sans-serif;
+}
+
+.hero-desc {
+    font-size: 20px;
+    color: gray;
+    padding-top: 10px;
+    font-family: sans-serif;
+}
+
+.btn {
+    width: 185px;
+    height: 48px;
+    border-radius: 37px;
+    background-color: #FFA62B;
+    color: white;
+    margin-top: 45px;
+    border: none;
+}
+
+.btnn {
+    width: 154px;
+    height: 48px;
+    border-radius: 37px;
+    background-color: white;
+    color: #00A0C1;
+    margin-top: 45px;
+    transition:0.5s;
+}
+
+.btnn:hover {
+    background-color: #FFA62B;
+}
+
+.parda {
+    display: flex;
+    gap: 150px;
+    padding-left: 70px;
+    padding-bottom: 200px;
+}
+
+.men {
+    font-size: 20px;
+    padding-bottom: 15px;
+    font-family: sans-serif;
+}
+
+.oyna {
+    padding-top: 10px;
+    font-size: 30px;
+    padding-bottom: 15px;
+    font-family: sans-serif;
+}
+
+.dilnura {
+    padding-top: 30px;
+    background-color: white;
+    padding-bottom: 30px;
+    padding-left: 40px;
+    padding-right: 30px;
+    box-shadow: 5px 5px 10px;
+}
+
+.dionur {
+    background-color: #00A0C1;
+}
+
+#statistik {
+    margin-top: -120px;
+}
+
+.crazy {
+    text-align: center;
+    font-size: 40px;
+
+}
+.chixol h1{
+    text-align: center;
+    font-size: 50px;
+}
+.chixol p{
+    font-size: 22px;
+    padding-top: 8px;
+    text-align: center;
+}
+.fruit {
+    text-align: center;
+    font-size: 22px;
+    padding-bottom: 70px;
+}
+
+.vafli {
+    display: flex;
+    gap: 100px;
+    padding-left: 100px;
+    padding-bottom: 100px;
+
+}
+
+.pult {
+    font-size: 25px;
+}
+
+.nos {
+    font-size: 19px;
+    padding-top: 20px;
+    padding-bottom: 20px;
+
+}
+
+.learn {
+    width: 600px;
+    height: 350px;
+    box-shadow: 5px 5px 10px black;
+    font-family: sans-serif;
+    padding: 30px;
+
+}
+
+.choynak {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    padding-bottom: 100px;
+    width: 100%;
+
+
+}
+
+
+.shampun {
+    width: 238px;
+    height: 209px;
+    box-shadow: 5px 5px 10px;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    ;
+}
+
+
+.rassom {
+    width: 48px;
+    height: 48px;
+
+}
+
+.hhp {
+    width: 53px;
+    height: 57px;
+    text-align: center;
+}
+
+.chixol {
+    text-align: center;
+    padding-bottom: 100px;
+}
+
+.koylak {
+    width:100%;
+
+}
+
+.bagima {
+    text-align: center;
+    padding-bottom: 100px;
+}
+.bagima h2{
+    text-align: center;
+    font-size: 40px;
+    padding-bottom: 20px;
+}
+.bagima p{
+    font-size: 22px;
+    text-align: center;
+}
+.muh{
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: 9px;
+    margin-bottom: 10px;
+}
+
+.ruchka {
+    display: flex;
+    display: inline-block;
+
+}
+
+.qisqich {
+    display: flex;
+    justify-content: center;
+    padding-bottom: 200px;
+}
+
+.qalam {
+    padding-left: 200px;
+    font-family: sans-serif;
+}
+
+.simple {
+    font-size: 40px;
+    padding-bottom: 5px;
+    padding-top: 40px;
+}
+
+.odamlar {
+    width: 32px;
+    height: 32px;
+    display: flex;
+    display: inline-block;
+}
+
+.top {
+  padding-top: 15px;
+  padding-bottom: 10px;
+}
+
+.yostiq {
+    gap: 70px;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding-bottom: 100px;
+}
+
+.tasbeh {
+    background-color: #16697A;
+    max-width: 900px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 30px;
+
+
+}
+
+.tasbeh h3 {
+    font-size: 25px;
+    color: white;
+}
+
+.tasbeh-input {
+    margin-top: 20px;
+    width: 400px;
+    height: 50px;
+    padding-left: 30px;
+}
+
+.tasbeh-btn {
+    margin-top: 20px;
+    width: 150px;
+    height: 50px;
+    background-color: #FFA62B;
+    color: white;
+    border: none;
+}
+.bilo{
+    padding-top: 20px;
+}
+.buy{
+    font-size: 15px;
+}
+.uy{
+    color: white;
+}
+
+.obloshka {
+    font-family: sans-serif;
+    padding-left: 150px;
+}
+.rubik{
+    width: 650px;
+    height: 400px;
+}
+
+.kom {
+    padding-left: 150px;
+    width: 450px;
+    height: 58px;
+}
+
+.tele {
+    padding-left: 100px;
+}
+
+.btnnn {
+    width: 100px;
+    height: 58px;
+}
+
+.fon {
+    justify-content: center;
+    display: flex;
+    gap: 50px;
+}
+
+.kitob {
+    text-align: center;
+    padding-top: 100px;
+    padding-bottom: 100px;
+}
+
+.kocha {
+    padding-bottom: 10px;
+    font-size: 20px;
+}
+
+.qwer {
+    width: 328px;
+    height: 333px;
+    background-color: #FFFFFF;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.tyui {
+    background-color: #252B42;
+}
+
+
+.dumaloq {
+    width: 160px;
+    height: 44px;
+    background-color: #FFFFFF;
+    border: 2px solid #FFA62B;
+}
+
+.aylana {
+    background-color: #252B42;
+    border: 2px solid white;
+}
+
+.index {
+    width: 1050px;
+    height: 50px;
+    padding: 15px;
+}
+
+.tosh {
+    height: 156px;
+    padding-top: 10px;
+}
+
+.zar {
+    width: 1050px;
+    height: 50px;
+}
+
+.chix {
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding-top: 100px;
+    padding-bottom: 100px;
+}
+
+.naqsh {
+    width: 168px;
+    height: 58px;
+    border-radius: 5px;
+    background-color: #FFA62B;
+    color: white;
+    border: none;
+}
+.bos{
+    padding-top: 10px;
+}
+
+.taroz {
+    display: flex;
+    justify-content: space-between;
+    background-color: #16697A;
+    padding: 30px;
+}
+
+.asd {
+    width: 115px;
+    height: 24px;
+    color: white;
+}
+
+.zx {
+    color: white;
+}
+
+.yer {
+    font-family: sans-serif;
+    display: flex;
+    display: inline-block;
+    justify-content: space-between;
+    color: #737373;
+}
+
+.wrapper {
+    justify-content: space-between;
+    justify-content: space-around;
+    display: flex;
+    padding: 10px;
+}
